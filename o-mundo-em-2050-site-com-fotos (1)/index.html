@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=58560685-cda8-494f-a9d8-9cb8d74e9276
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Mundo em 2050 – O Nosso Futuro</title>
+<meta name="description" content="O mundo em 2050: tecnologia, ambiente e sociedade do futuro.">
+<style>
+:root{--fundo:#f3f8f6;--painel:#fff;--texto:#0f2229;--suave:#51666d;--azul:#0b7d96;--verde:#2f7d4f;--laranja:#c75a1a;--linha:#d6e2df;--max:900px}
+@media (prefers-color-scheme:dark){:root{--fundo:#0c1a1f;--painel:#13262d;--texto:#e8f1f0;--suave:#9db1b7;--azul:#4fc3d9;--verde:#7fd19b;--laranja:#f0a070;--linha:#25404a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;color:var(--texto);background:var(--fundo)}
+a{color:var(--azul)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:5;background:var(--painel);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-top:.8rem;padding-bottom:.8rem}
+.logo{font-weight:800;text-decoration:none;color:var(--texto)}
+.logo b{color:var(--azul)}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--suave)}
+nav a:hover{color:var(--texto)}
+.hero{padding:4.5rem 0 3rem}
+.hero h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.08;margin:0 0 1rem;letter-spacing:-.02em}
+.hero p{font-size:1.2rem;color:var(--suave);max-width:56ch}
+section{padding:2.5rem 0;border-top:1px solid var(--linha)}
+h2{font-size:1.6rem;margin:0 0 .75rem}
+h3.sub{font-size:1.15rem;margin:1.5rem 0 .25rem}
+p{max-width:66ch}
+.botao{display:inline-block;margin-top:.5rem;padding:.75rem 1.4rem;background:var(--azul);color:#06161b;border:0;border-radius:6px;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}
+.grelha{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:1rem}
+.cartao{background:var(--painel);border:1px solid var(--linha);border-left:4px solid var(--azul);border-radius:8px;padding:1rem 1.2rem}
+.cartao.floresta{border-left-color:var(--verde)}
+.cartao h3{margin:0 0 .35rem;font-size:1.05rem}
+.cartao p{margin:0;color:var(--suave)}
+a.cartao{display:block;text-decoration:none;color:inherit}
+a.cartao:hover{border-left-color:var(--laranja)}
+.media{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;padding:1rem;margin-top:1rem;background:var(--painel);border:2px dashed var(--linha);border-radius:8px;color:var(--suave)}
+.media img,.media video,.media iframe{width:100%;height:100%;object-fit:cover;border:0;border-radius:6px}
+.linha-tempo{list-style:none;margin:1rem 0 0;padding:0;border-left:3px solid var(--linha)}
+.linha-tempo li{position:relative;padding:0 0 1.1rem 1.2rem}
+.linha-tempo li::before{content:"";position:absolute;left:-9px;top:.5rem;width:15px;height:15px;border-radius:50%;background:var(--laranja)}
+.linha-tempo strong{display:block}
+form{display:grid;gap:1rem;max-width:520px;margin-top:1rem}
+label{display:grid;gap:.3rem;font-weight:600}
+input,textarea{font:inherit;padding:.65rem;color:inherit;background:var(--painel);border:1px solid var(--linha);border-radius:6px}
+#ideias{display:grid;gap:.75rem;margin-top:1rem}
+.aviso{color:var(--suave);font-size:.9rem}
+footer{border-top:1px solid var(--linha);padding:1.5rem 0;color:var(--suave);font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#inicio">O Mundo em <b>2050</b></a>
+  <nav aria-label="Principal"><ul>
+    <li><a href="#cidades">Cidades</a></li>
+    <li><a href="#energia">Energia</a></li>
+    <li><a href="#escola">Escola</a></li>
+    <li><a href="#oceanos">Oceanos e Florestas</a></li>
+    <li><a href="#participe">Participe</a></li>
+  </ul></nav>
+</div></header>
+
+<main class="wrap">
+
+  <!-- PÁGINA 1: INÍCIO -->
+  <div class="hero" id="inicio">
+    <h1>Como vai ser a vida em 2050?</h1>
+    <p>Um portal do futuro: transportes, energia, escola e natureza daqui a pouco mais de vinte anos. Explora as ideias e partilha a tua.</p>
+    <a class="botao" href="#cidades">Começar a viagem</a>
+    <div class="media" role="img" aria-label="Espaço para vídeo ou animação de boas-vindas"><img src="assets/01-hero-mundo-2050.jpg" alt="Cidade futurista sustentável no ano 2050"></div>
+    <div class="grelha">
+      <a class="cartao" href="#cidades"><h3>Cidades Inteligentes e Mobilidade</h3><p>Como nos vamos deslocar?</p></a>
+      <a class="cartao" href="#energia"><h3>A Grande Transição Energética</h3><p>Um mundo movido a energias limpas.</p></a>
+      <a class="cartao" href="#escola"><h3>A Escola e as Profissões do Futuro</h3><p>Aprender com IA e realidade virtual.</p></a>
+      <a class="cartao" href="#oceanos"><h3>Preservação dos Oceanos e Florestas</h3><p>Tecnologia ao serviço da natureza.</p></a>
+    </div>
+  </div>
+
+  <!-- PÁGINA 2: CIDADES -->
+  <section id="cidades">
+    <h2>Cidades Inteligentes e Mobilidade</h2>
+    <p>Como serão os transportes em 2050? Carros voadores, redes de hipertubos, transportes 100% elétricos e gratuitos?</p>
+    <div class="grelha">
+      <div class="cartao"><h3>Transportes 100% elétricos</h3><p>Autocarros, comboios e carros sem emissões, ligados a uma rede inteligente.</p></div>
+      <div class="cartao"><h3>Hipertubos</h3><p>Cápsulas a grande velocidade entre cidades, em tubos de baixa pressão.</p></div>
+      <div class="cartao"><h3>Mobilidade aérea</h3><p>Veículos voadores para curtas distâncias e emergências.</p></div>
+      <div class="cartao"><h3>Transporte público gratuito</h3><p>Menos carros particulares, menos trânsito e menos poluição.</p></div>
+    </div>
+    <ul class="linha-tempo">
+      <li><strong>Hoje</strong>Carros elétricos cada vez mais comuns.</li>
+      <li><strong>2035</strong>Frotas públicas sem emissões nas grandes cidades.</li>
+      <li><strong>2050</strong>Mobilidade integrada, partilhada e quase sem trânsito.</li>
+    </ul>
+    <div class="media" role="img" aria-label="Espaço para imagem ou vídeo"><img src="assets/02-cidades-mobilidade.jpg" alt="Cidade sustentável com transportes elétricos e mobilidade inteligente em 2050"></div>
+  </section>
+
+  <!-- PÁGINA 3: ENERGIA -->
+  <section id="energia">
+    <h2>A Grande Transição Energética</h2>
+    <p>Como é que o mundo se poderia tornar num lugar movido a 100% por energias limpas?</p>
+    <div class="grelha">
+      <div class="cartao"><h3>Sol</h3><p>Painéis solares em telhados, estradas e campos.</p></div>
+      <div class="cartao"><h3>Vento</h3><p>Parques eólicos em terra e no mar.</p></div>
+      <div class="cartao"><h3>Marés</h3><p>Energia das ondas e das marés, muito útil em países com costa.</p></div>
+      <div class="cartao"><h3>Hidrogénio verde</h3><p>Armazena energia e alimenta indústria e transportes pesados.</p></div>
+    </div>
+    <ul class="linha-tempo">
+      <li><strong>Hoje</strong>As renováveis já produzem grande parte da eletricidade em Portugal.</li>
+      <li><strong>2035</strong>Fim do carvão e crescimento do hidrogénio verde.</li>
+      <li><strong>2050</strong>Sistema elétrico quase totalmente limpo.</li>
+    </ul>
+    <div class="media" role="img" aria-label="Espaço para imagem ou vídeo"><img src="assets/03-energia-limpa.jpg" alt="Paisagem costeira com energia solar, eólica, das ondas e hidrogénio verde"></div>
+  </section>
+
+  <!-- PÁGINA 4: ESCOLA -->
+  <section id="escola">
+    <h2>A Escola e as Profissões do Futuro</h2>
+    <p>Que profissões vão existir em 2050? Como serão as salas de aula com Inteligência Artificial e Realidade Virtual?</p>
+    <div class="grelha">
+      <div class="cartao"><h3>Tutor com IA</h3><p>Ajuda personalizada ao ritmo de cada aluno.</p></div>
+      <div class="cartao"><h3>Aulas em realidade virtual</h3><p>Visitar a Roma antiga ou o interior de uma célula.</p></div>
+      <div class="cartao"><h3>Novas profissões</h3><p>Engenheiro de IA, gestor de energia limpa, especialista em robótica.</p></div>
+      <div class="cartao"><h3>Aprender toda a vida</h3><p>Formação contínua para acompanhar a mudança.</p></div>
+    </div>
+    <ul class="linha-tempo">
+      <li><strong>Hoje</strong>Computadores e plataformas digitais nas aulas.</li>
+      <li><strong>2035</strong>Assistentes de IA e laboratórios virtuais.</li>
+      <li><strong>2050</strong>Ensino imersivo e totalmente personalizado.</li>
+    </ul>
+    <div class="media" role="img" aria-label="Espaço para imagem ou vídeo"><img src="assets/04-escola-futuro.jpg" alt="Sala de aula do futuro com inteligência artificial e realidade virtual"></div>
+  </section>
+
+  <!-- PÁGINA 5: OCEANOS E FLORESTAS -->
+  <section id="oceanos">
+    <h2>Preservação dos Oceanos e Florestas</h2>
+    <p>Soluções tecnológicas para proteger as costas mundiais, combater a poluição dos plásticos e prevenir incêndios florestais com robótica e IA.</p>
+    <h3 class="sub">Oceanos</h3>
+    <div class="grelha">
+      <div class="cartao"><h3>Robôs limpa-oceanos</h3><p>Barreiras e drones aquáticos que recolhem plástico nos rios, antes de chegar ao mar.</p></div>
+      <div class="cartao"><h3>Proteção das costas</h3><p>Sensores que medem a erosão e recifes artificiais que travam as ondas.</p></div>
+      <div class="cartao"><h3>Menos plástico na origem</h3><p>Embalagens biodegradáveis e reciclagem com ajuda de IA.</p></div>
+    </div>
+    <h3 class="sub">Florestas</h3>
+    <div class="grelha">
+      <div class="cartao floresta"><h3>Drones de vigilância</h3><p>Patrulham a floresta e alertam os bombeiros ao primeiro sinal de fumo.</p></div>
+      <div class="cartao floresta"><h3>IA de prevenção</h3><p>Cruza dados de clima, vento e vegetação para prever onde o risco é maior.</p></div>
+      <div class="cartao floresta"><h3>Robôs florestais</h3><p>Máquinas que limpam o mato e plantam árvores em zonas ardidas.</p></div>
+    </div>
+    <ul class="linha-tempo">
+      <li><strong>Hoje</strong>Satélites e câmaras já ajudam a vigiar florestas e a medir a poluição.</li>
+      <li><strong>2035</strong>Drones autónomos patrulham as zonas de maior risco e limpam rios e baías.</li>
+      <li><strong>2050</strong>Oceanos mais limpos, costas protegidas e florestas vigiadas em tempo real.</li>
+    </ul>
+    <div class="media" role="img" aria-label="Espaço para imagem ou vídeo"><img src="assets/05-oceanos-florestas.jpg" alt="Tecnologia a proteger oceanos e florestas no futuro"></div>
+  </section>
+
+  <!-- PÁGINA 6: PARTICIPE -->
+  <section id="participe">
+    <h2>A Comunidade / Participe</h2>
+    <p>Como imaginas o mundo em 2050? Envia a tua ideia e ela aparece aqui em baixo.</p>
+    <form id="form-ideia">
+      <label>Nome <input type="text" name="nome" required maxlength="40"></label>
+      <label>A tua ideia para 2050 <textarea name="ideia" rows="4" required maxlength="400"></textarea></label>
+      <button class="botao" type="submit">Enviar ideia</button>
+    </form>
+    <p class="aviso">As ideias ficam guardadas apenas neste navegador. Para receber as de todos, liga o formulário a um serviço como o Formspree ou o Google Forms.</p>
+    <div id="ideias"></div>
+  </section>
+
+</main>
+
+<footer><div class="wrap">O Mundo em 2050 &ndash; O Nosso Futuro &middot; Aplicações Informáticas, 11.º ano</div></footer>
+
+<script>
+(function(){
+  var lista=document.getElementById("ideias"),form=document.getElementById("form-ideia"),ideias=[];
+  try{ideias=JSON.parse(localStorage.getItem("ideias2050")||"[]");}catch(e){}
+  function mostrar(){
+    lista.innerHTML="";
+    ideias.slice().reverse().forEach(function(i){
+      var d=document.createElement("div");d.className="cartao";
+      var h=document.createElement("h3");h.textContent=i.nome;
+      var p=document.createElement("p");p.textContent=i.ideia;
+      d.appendChild(h);d.appendChild(p);lista.appendChild(d);
+    });
+  }
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    ideias.push({nome:form.nome.value.trim(),ideia:form.ideia.value.trim()});
+    try{localStorage.setItem("ideias2050",JSON.stringify(ideias));}catch(e){}
+    form.reset();mostrar();
+  });
+  mostrar();
+})();
+</script>
+</body>
+</html><script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="58560685-cda8-494f-a9d8-9cb8d74e9276" data-app-host="app.netlify.com" data-account-tier="free"></script>
